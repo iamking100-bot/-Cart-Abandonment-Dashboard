@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart Abandonment Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <!-- Sidebar -->
+      <div class="sidebar">
+        <div class="brand">
+          <span class="material-symbols-outlined icon">shopping_cart</span>
+          <div class="brand-name">ShopLot</div>
+        </div>
+
+        <div class="menu">
+          <div class="menu-item active">
+            <span class="material-symbols-outlined">dashboard</span>
+            <div>Dashboard</div>
+          </div>
+          <div class="menu-item">
+            <span class="material-symbols-outlined">group</span>
+            <div>Customers</div>
+          </div>
+          <div class="menu-item">
+            <span class="material-symbols-outlined">shopping_bag</span>
+            <div>Abandoned Carts</div>
+          </div>
+          <div class="menu-item">
+            <span class="material-symbols-outlined">campaign</span>
+            <div>Campaigns</div>
+          </div>
+          <div class="menu-item">
+            <span class="material-symbols-outlined">settings</span>
+            <div>Settings</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Section -->
+      <div class="main">
+        <!-- Topbar -->
+        <div class="topbar">
+          <div class="searchbar">
+            <span class="material-symbols-outlined">search</span>
+            <input type="text" placeholder="Search customers or carts..." />
+          </div>
+          <div class="top-actions">
+            <span class="material-symbols-outlined">notifications</span>
+            <div class="avatar">A</div>
+          </div>
+        </div>
+
+        <!-- Stats -->
+        <div class="stats">
+          <div class="stat-card">
+            <div class="stat-title">Abandoned Carts</div>
+            <div class="stat-value">125</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-title">Recovery Rate</div>
+            <div class="stat-value">62%</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-title">Revenue Recovered</div>
+            <div class="stat-value">$2,500</div>
+          </div>
+        </div>
+
+        <!-- Table and Preview -->
+        <div class="content">
+          <!-- Table -->
+          <div class="table-container">
+            <div class="table-header">
+              <div class="customer">Customer</div>
+              <div class="item">Items</div>
+              <div class="cartvalue">Cart Value</div>
+              <div class="date">Date</div>
+              <div class="statusid">Status</div>
+            </div>
+
+            <div class="table-row">
+              <div class="customers">
+                <div class="avatar small">M</div>
+                <div>Michael Scott</div>
+              </div>
+              <div class="items">
+                <div class="product-chip">T-shirt</div>
+                <div class="product-chip">Cap</div>
+              </div>
+              <div class="cartvalues">$49.99</div>
+              <div class="dates">Oct 15, 2025</div>
+              <div class="status sent">Email Sent</div>
+            </div>
+
+             <div class="table-row">
+              <div class="customers">
+                <div class="avatar small">E</div>
+                <div>Evans Oblong</div>
+              </div>
+              <div class="items">
+                <div class="product-chip">Electric jug</div>
+              </div>
+              <div class="cartvalues">$70.00</div>
+              <div class="dates">Oct 8, 2025</div>
+              <div class="status sent">Email Sent</div>
+            </div>
+
+             <div class="table-row">
+              <div class="customers">
+                <div class="avatar small">F</div>
+                <div>Eden Chike</div>
+              </div>
+              <div class="items">
+                <div class="product-chip">ArtKit</div>
+              </div>
+              <div class="cartvalues">$30.00</div>
+              <div class="dates">Oct 2, 2025</div>
+              <div class="status opened">Email Opened</div>
+            </div>
+
+            <div class="table-row">
+              <div class="customers">
+                <div class="avatar small">F</div>
+                <div>Emma kate</div>
+              </div>
+              <div class="items">
+                <div class="product-chip">T-shirt</div>
+              </div>
+              <div class="cartvalues">$5.00</div>
+              <div class="dates">Oct 2, 2025</div>
+              <div class="status recovered">Recovered</div>
+            </div>
+
+                <div class="table-row">
+              <div class="customers">
+                <div class="avatar small">M</div>
+                <div>Michael Scott</div>
+              </div>
+              <div class="items">
+                <div class="product-chip">T-shirt</div>
+                <div class="product-chip">Cap</div>
+              </div>
+              <div class="cartvalues">$49.99</div>
+              <div class="dates">Oct 15, 2025</div>
+              <div class="status sent">Email Sent</div>
+            </div>
+
+             <div class="table-row">
+              <div class="customers">
+                <div class="avatar small">E</div>
+                <div>Evans Oblong</div>
+              </div>
+              <div class="items">
+                <div class="product-chip">Electric jug</div>
+              </div>
+              <div class="cartvalues">$70.00</div>
+              <div class="dates">Oct 8, 2025</div>
+              <div class="status sent">Email Sent</div>
+            </div>
+
+             <div class="table-row">
+              <div class="customers">
+                <div class="avatar small">F</div>
+                <div>Eden Chike</div>
+              </div>
+              <div class="items">
+                <div class="product-chip">ArtKit</div>
+              </div>
+              <div class="cartvalues">$30.00</div>
+              <div class="dates">Oct 2, 2025</div>
+              <div class="status opened">Email Opened</div>
+            </div>
+
+            <div class="table-row">
+              <div class="customers">
+                <div class="avatar small">F</div>
+                <div>Emma kate</div>
+              </div>
+              <div class="items">
+                <div class="product-chip">T-shirt</div>
+              </div>
+              <div class="cartvalues">$5.00</div>
+              <div class="dates">Oct 2, 2025</div>
+              <div class="status recovered">Recovered</div>
+            </div>
+
+            
+            </div>
+          </div>
+
+          <!-- Preview Panel -->
+          <!-- <div class="preview">
+            <div class="preview-header">
+              <div class="preview-title">Cart Preview</div>
+            </div>
+            <div class="preview-customer">
+              <div class="avatar large">M</div>
+              <div>
+                <div class="name">Michael Scott</div>
+                <div class="email">michael@dundermifflin.com</div>
+              </div>
+            </div>
+            <div class="divider"></div>
+
+            <div class="preview-items">
+              <div class="product-row">
+                <div>T-shirt</div>
+                <div>$29.99</div>
+              </div>
+              <div class="product-row">
+                <div>Cap</div>
+                <div>$19.99</div>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="timeline">
+              <div class="step">
+                <span class="material-symbols-outlined">mail</span>
+                <div>Email Sent</div>
+              </div>
+              <div class="step">
+                <span class="material-symbols-outlined">drafts</span>
+                <div>Email Opened</div>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="actions">
+              <div class="btn primary">
+                <span class="material-symbols-outlined">send</span>
+                <div>Send Recovery Email</div>
+              </div>
+            </div>
+          </div> -->
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
